@@ -8,7 +8,7 @@ Antes de nada algunos apuntes:
 
 * PAWS no tenía un atributo para luz de objetos especificamente, simplemente el objeto 0 era la única fuente de luz, y llevaba el atributo implicito. 
 
-* Algunos condactos no hacen nada porque no tienen sentido en el contexto de ngpaws, especialmente todos los relacionados con control de la pantalla  (PROTECT, SAVEAT, BACKAT) o colores (INK, PAPER, BORDER, etc.). Además, hay otros condactos que pueden no funcionar porque han cambiado sus parámetros (BEEP). Tienes información sobre todo esto en el artículo [[Compatibilidad hacia atrás]]. 
+* Algunos condactos no hacen nada porque no tienen sentido en el contexto de ngpaws, especialmente todos los relacionados con control de la pantalla  (PROTECT, SAVEAT, BACKAT) o colores (INK, PAPER, BORDER, etc.). Además, hay otros condactos que pueden no funcionar porque han cambiado sus parámetros (BEEP). Tienes información sobre todo esto en el artículo [Compatibilidad hacia atrás](Compatibilidad hacia atrás). 
 
 * Date cuenta que al portar un juego de Spectrum a ngPAWS, la elaborada base de datos de inicio de ngAPAWS no será incluida. Por ello las respuestas a muchas acciones pueden no estar, y aunque la existencia de muchos "no puedes hacer eso" es mas o menos normal en un juego de Spectrum, para los estándares actuales es muy pobre. Se recomienda hacer una mezcla del código original con la librería base de ngPAWS, pero claro, eso es otro reto.
 
