@@ -2,7 +2,7 @@ Para crear tu propio juego o historia, tendrás que instalar ngPAWS primero. Por
 
 ### Windows
 
-1. Descarga la instalación para Windows desde la [[página de descargas|descargas]] y extrae el fichero en una carpeta de tu ordenador, por ejemplo  c:\ngpaws.
+1. Descarga la instalación para Windows desde la [página de descargas](descargas) y extrae el fichero en una carpeta de tu ordenador, por ejemplo  c:\ngpaws.
 
 2. Ejecuta el el programa "ngpaws"
 
