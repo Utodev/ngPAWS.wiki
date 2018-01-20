@@ -20,7 +20,7 @@ DROP _
  NOTEQ 51 255  ; Is there any referenced object in the player order? 
  WORN @51      ; Is it worn?
  PLACE @51 @38 ; Place the object whose number is at flag 51 at the location currently at flag 38
- WRITELN "You drop _."
+ SYSMESS 39    ; You drop xxx
  DONE
 ```
 
