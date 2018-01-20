@@ -26,4 +26,6 @@ DROP _
 
 Indirection is a powerful tool, that allows many automatizations and reduces the code in many cases, but you need to know what you are doing, cause indirection may lead to unexpected situations. For instance, in the first example, what would happen if flag 89 contains 120 and object 120 is not defined? Situations like that, unexpected for ngPAWS, have different results: some times nothing will happen (nor good, nor bad, nothing), other times an error message will be shown, etc.
 
+Many times [[system flags]] are used for indirection, but you can also use your own user flags for that.
+
 
