@@ -20,8 +20,8 @@ Digamos que queremos que los jugadores  puedan dejar objetos que lleven puestos 
 DEJAR _
  NOTEQ 51 255  ; Hay algún objeto referenciado por la orden del jugador?
  WORN @51      ; Si es así, lo llevamos puesto?
- PLACE @51 @38 ;  Pon el objeto cuyo número está en el flag 51 en la localidad cuyo número está en el flah 38.
- WRITELN "You drop _."
+ PLACE @51 @38 ; Pon el objeto cuyo número está en el flag 51 en la localidad cuyo número está en el flah 38.
+ SYSMESS 39    ; Dejas xxxx
  DONE
 ```
 
