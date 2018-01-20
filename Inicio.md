@@ -12,14 +12,15 @@ Antes de empezar, si eres o fuiste un usuario de PAWS, aun te recomiendo leer la
 * Capítulo 6: [[Eventos]]
 * Capítulo 7: [[El bucle principal]]
 * Capítulo 8: [[Los flags]]
+* Capítulo 9: [[Indirección]]
 
 
 
 ### Guía avanzada
 
-* Capítulo 9: [El proceso interrupción](El-proceso-interrupción)
-* Capítulo 10: [Depurando errores con la consola javascript](Depurando-errores-con-la-consola-javascript)
-* Capítulo 11: [[Plugins y extensiones de ngPAWS]]
+* Capítulo 10: [El proceso interrupción](El-proceso-interrupción)
+* Capítulo 11: [Depurando errores con la consola javascript](Depurando-errores-con-la-consola-javascript)
+* Capítulo 12: [[Plugins y extensiones de ngPAWS]]
 
 
 ### Tutoriales
