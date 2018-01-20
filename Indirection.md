@@ -19,7 +19,7 @@ Let's say we want to allow players to directly drop items they are wearing, with
 DROP _
  NOTEQ 51 255  ; Is there any referenced object in the player order? 
  WORN @51      ; Is it worn?
- PLACE @51 @38 ; Place the object whose number is at flag 51 at the location currently at flag 38 (
+ PLACE @51 @38 ; Place the object whose number is at flag 51 at the location currently at flag 38
  WRITELN "You drop _."
  DONE
 ```
