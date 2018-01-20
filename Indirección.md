@@ -26,3 +26,5 @@ DEJAR _
 ```
 
 La indirección es una herramienta poderosa, que permite muchas automatizaciones y reduce el código en muchos casos, pero necesita saber lo que haces, porque puede llevar a situaciones inesperadas. Por ejemplo, en el primer ejemplo, que pasaría si el flag 89 contiene 120 y no hay 120 objetos en la aventura? En situaciones como esa, ngPAWS responde diferente dependiendo del caso: a veces no hace nada (ni malo, ni bueno, nada) y a veces se muestra un mensaje de error que verá el jugador.
+
+Muchas veces los [[flags del sistema]] se usan para la indirección, pero también puedes usar tus propios flags de usuario.
