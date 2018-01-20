@@ -14,13 +14,14 @@ Before we start, if you are or were a PAWS developer, I still recommend you to h
 * Chapter 6: [[Unattended events]]
 * Chapter 7: [[The main loop]]
 * Chapter 8: [[The flags]]
+* Chapter 9: [[Indirection]]
 
 
 ### Advanced guide
 
-* Chapter 9: [[The interrupt process]]
-* Chapter 10: [[Debugging with the javascript console]]
-* Chapter 11: [[ngPAWS plugins and extensions]]
+* Chapter 10: [[The interrupt process]]
+* Chapter 11: [[Debugging with the javascript console]]
+* Chapter 12: [[ngPAWS plugins and extensions]]
 
 
 ### Tutorials
