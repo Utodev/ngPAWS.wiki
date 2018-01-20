@@ -35,3 +35,13 @@ flags[34]=7
 ```
 
 Please notice that the console doesn't know about [txtpaws](txtpaws) identifiers so you will always need to use the numeric value in the console.
+
+### Switching rooms
+
+The easiest way to move to another room in the game is to type this in the console:
+
+```
+ACCgoto(34); // change this to the room you're going to
+orderEnteredLoop('LOOK'); // or whatever the "look" command is in your game
+
+```

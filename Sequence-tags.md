@@ -17,6 +17,7 @@ Please see below for the list of sequence tags avaliable, each one illustrated w
 | {WEIGHT&#124;flagno} | displays the weight of object referred by flag flagno contents|
 | {OLOCATION&#124;flagno} | displays the current location of object referred by flag flagno contents|
 | {LOCATION&#124;flagno} | displays the location description for location referred by flag flagno contents|
+| {EXITS&#124;locno&#124;mesno} | displays the same text as the [EXITS](EXITS) condact|
 | {MESSAGE&#124;flagno} | displays the message referred by flag flagno contents|
 | {SYSMESS&#124;flagno} | displays the system message referred by flag flagno contents|
 | {TEXTPIC&#124;sample.jpg&#124;orientation} | draws image sample.jpg. Image must be at the "dat" folder. Check [TEXTPIC](TEXTPIC) condact to understand orientation parameter|

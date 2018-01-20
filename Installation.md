@@ -18,7 +18,7 @@ To create your own game/story you will have to install ngPAWS in your computer f
 
 ### Linux (x86)
 
-1. Download the Linux x86 installation package from the [[download page|downloads]] and extract it at some folder in your computer. For instance, ~/ngpaws.
+1. Download the Linux x86 installation package from the [download page](http://www.ngpaws.com/#Downloads) and extract it at some folder in your computer. For instance, ~/ngpaws.
 
 2. Copy the new_game_pack folder somewhere else. Every time you want to create a new game you have to copy that folder (an empty game) into some other. 
 
