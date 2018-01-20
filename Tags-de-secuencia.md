@@ -17,6 +17,7 @@ Aquí hay una tabla con las diferentes tags de secuencia disponibles, cada una i
 | {WEIGHT&#124;flagno} | muestra el peso del objeto referenciado por el flag flagno|
 | {OLOCATION&#124;flagno} | muestra la localidad actual del del objeto referenciado por el flag flagno|
 | {LOCATION&#124;flagno} | muestra la descripcion de la localidad actual del objeto referenciado por el flag flagno|
+| {EXITS&#124;locno&#124;mesno} | muestra el mismo texto que el condacto [EXITS](EXITS)|
 | {MESSAGE&#124;flagno} | muestra el mensaje referenciado por el flag flagno|
 | {SYSMESS&#124;flagno} | muestra el mensaje del sistema del objeto referenciado por el flag flagno|
 | {TEXTPIC&#124;ejemplo.jpg&#124;orientation} | muestra la imagen ejemplo.jpg. La imagen debe estar en la carpeta "dat". Ver [TEXTPIC](TEXTPIC_ES) para entender el parámetro "orientacion"|
