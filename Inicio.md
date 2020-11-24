@@ -49,7 +49,7 @@ El editor de ngPAWS trae incorporado un "asistente de puzles" que te puede evita
 
 Es posible mejorar ngPAWS añadiendo funcionalidades, condactos, librerías, pero para ello es necesario saber programar en javascript. Si eres nuevo en ngPAWS olvídate de esto por ahora, porque es muy probable que no lo necesites nunca.
 
-* [Creando tus propios condactos]](se necesita saber javascript)
+* [[Creando tus propios condactos]](se necesita saber javascript)
 * [[Expandiendo las funcionalidades de ngPAWS]](se necesita saber javascript)
 * [Hooks](hooks_es) (se necesita saber javascript)
 * [Cambiando la configuración de la pantalla](Cambiando-la-configuración-de-la-pantalla) (se necesita saber CSS)
