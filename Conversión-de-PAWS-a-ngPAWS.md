@@ -47,13 +47,13 @@ SUBCHAR "]" "¿";
 
 * **Arreglando el vocabulario**
 
-Como PAWS solo reconocía 5 caracteres pero ngPAWS necesit 10, es necesario alargar las palabras que tengan más de 5 letras hasta su longitud real o hasta 10 caracteres (lo que ocurra entes)
+Como PAWS solo reconocía 5 caracteres pero ngPAWS necesita 10, es necesario alargar las palabras que tengan más de 5 letras hasta su longitud real o hasta 10 caracteres (lo que ocurra entes)
 
-* No arregles las palabras excepto si es necesario, simplemente añade sinónimos con el mismo número y tipo de palabra. Esto es así porque a veces la palabra es también usada en los procesos, y si reemplazas la version corta (CALEN) por la larga (CALENDARIO) al final dará error donde ponía "MIRAR CALEN". Solo reemplazalas si hacerlo genera una ambigüedad.
+* No modifiques las palabras, simplemente añade sinónimos con el mismo número y tipo de palabra. Esto es así porque a veces la palabra es también usada en los procesos, y si reemplazas la versión corta (CALEN) por la larga (CALENDARIO) al final dará error donde tenias una entrada "MIRAR CALEN". Solo reemplázalas si no hacerlo genera una ambigüedad.
 
-* Si estás convirtiendo un juego en español, o cualquier otro idioma donde la conjugación del verbo difiere en imperativo e infinitico, asegúrate de añadir ambos:  (por ejemplo para EMPUJ deberás añadir EMPUJAR y EMPUJA).
+* Si estás convirtiendo un juego en español, o cualquier otro idioma donde la conjugación del verbo difiere en imperativo e infinitivo, asegúrate de añadir ambos:  (por ejemplo para EMPUJ deberás añadir EMPUJAR y EMPUJA).
 
-* Si no estás conpletamente seguro de una palabra (5 letras no te permiten reconocerlas)trata de encontrarla ene l fichero inp, probablemente hay una referencia a ella en  e código. También puedes mirar el tipo de palabra (probablemente saber si es un nombre, verbo, adjetivo, etc. puede ayudar)
+* Si no estás completamente seguro de una palabra (5 letras no te permiten reconocerlas) trata de encontrarla en el fichero inp, probablemente hay una referencia a ella en el código. También puedes mirar el tipo de palabra (probablemente saber si es un nombre, verbo, adjetivo, etc. puede ayudar)
 
 * **Arreglando los mensajes del sistema**
 
@@ -63,7 +63,7 @@ ngPAWS utiliza más mensajes que el PAW original, lo que puede provocar dos cosa
 
 * Debido a los limites de PAWS, algunos programadores de Spectrum usaron mensajes del sistema como mensajes (porque se les acabaron los mensajes de usuario). Si los mensajes del sistema 54 y susperiores son usados por tu juego , y ngPAWS usa los mensajes 54-67, aparece un conflicto. Tendrás que mover manualmente esos mensajes a la tabla de mensajes de usauario (que en ngPAWS admite más de 25%) y luego buscar donde aparezcan las llamadas a los mensajes antiguos con [SYSMESS](SYSMESS_ES) y sustituirlas con MESSAGE y el nuevo número del mensaje. Después, traernos los mensajes de la base de datos de ngpaws (punto anterior).
 
-* **Obteniendiendo el fichero code.txp **
+* **Obteniendo el fichero code.txp **
 
 Una vez parchado nuestro fichero fichero.inp, podemos exportar a ngPAWS usando inpaws así:
 
@@ -77,11 +77,11 @@ Tienes que buscar la linea /STX y quitar el comentario que hay justo detrás par
 
 * **Cosas a comprobar**
 
-Ahora que tenemos nuestro juego en ngPAWS , es hora de chequear el juego. EChale un ojo a la [[Compatibilidad hacia atrás]]. 
+Ahora que tenemos nuestro juego en ngPAWS , es hora de chequear el juego. Échale un ojo a la [[Compatibilidad hacia atrás]]. 
 
-Aparte de otras cosas generales, deberás tener especial cuuidado con: 
+Aparte de otras cosas generales, deberás tener especial cuidado con: 
 
-* Condacto ANYKEY : es dificil de implementar en javascript asi que ngPAWS lo hace de una manera un tanto precaria. Intenta comprobar cada uso del mismo y si no fucniona trata de usar  [BLOCK](BLOCK_ES) en su lugar.
+* Condacto ANYKEY : es difícil de implementar en javascript así que ngPAWS lo hace de una manera un tanto precaria. Intenta comprobar cada uso del mismo y si no funciona trata de usar  [BLOCK](BLOCK_ES) en su lugar.
 
 * Otros condactos a comprobar especialmente son:
 
@@ -89,9 +89,9 @@ Aparte de otras cosas generales, deberás tener especial cuuidado con:
   * [GRAPHIC](GRAPHIC_ES)(sus parámetros y uso cambian)
   * [EXTERN](EXTERN_ES) (por su contenido diseñado explícitamente para el ZX Spectrum, portarlo no es posible )
 
-* También hay otros condatos que no harán nada, pero no recibirás ningún aviso: : [INPUT](INPUT_ES), [SAVEAT](SAVEAT_ES), [BACKAT](BACKAT_ES), [PRINTAT](PRINTAT_ES), [RESET](RESET_ES),[PROMPT](PROMPT_ES), [PROTECT](PROTECT_ES), [LINE](LINE_ES), [MODE](MODE_ES), [CHARSET](CHARSET_ES),[BORDER](BORDER_ES), [INK](INK_ES), [PAPER](PAPER_ES) and [TIME](TIME_ES).
+* También hay otros condactos que no harán nada, pero no recibirás ningún aviso: : [INPUT](INPUT_ES), [SAVEAT](SAVEAT_ES), [BACKAT](BACKAT_ES), [PRINTAT](PRINTAT_ES), [RESET](RESET_ES),[PROMPT](PROMPT_ES), [PROTECT](PROTECT_ES), [LINE](LINE_ES), [MODE](MODE_ES), [CHARSET](CHARSET_ES),[BORDER](BORDER_ES), [INK](INK_ES), [PAPER](PAPER_ES) and [TIME](TIME_ES).
 
-* Cualquier proceso que compruebe los flags 56 o 57 encontrarán diferentes datos (ver [[mensajes del sistema]] y la definicion de los mismos en PAWS para entender la diferencia).
+* Cualquier proceso que compruebe los flags 56 o 57 encontrarán diferentes datos (ver [[mensajes del sistema]] y la definición de los mismos en PAWS para entender la diferencia).
 
 *ngPAWS usa el flag 12 como flag del sistema. Si el juego usa el flag 12 para sus propios asuntos habrá un conflicto que hay que solucionar.
 
@@ -99,4 +99,4 @@ Aparte de otras cosas generales, deberás tener especial cuuidado con:
 
 Puedes extraer los gráficos del snapshot usando PAWGR (http://www.caad.es/modulos.php?modulo=descarga&id=588) 
 
-Eso sí, las imágenes extraidas son realmente pequeñas (256x192) y contienen la pantalla completa del Spectrum por lo que las filas de abajo estarán en blanco. Sugiero que las uses más como base para nuevos gráficos que tal cual, porque a resoluciones actuales serán casi como thumbnails.
+Eso sí, las imágenes extraídas son realmente pequeñas (256x192) y contienen la pantalla completa del Spectrum por lo que las filas de abajo estarán en blanco. Sugiero que las uses más como base para nuevos gráficos que tal cual, porque a resoluciones actuales serán casi como thumbnails.
